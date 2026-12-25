@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-18T19:25:41.997130+00:00",
+  "generated_at_utc": "2026-12-25T20:12:00.194691+00:00",
   "row_count": 3689,
   "success_count": 3689,
   "error_count": 0,
   "error_rate": 0.0,
   "shard_file_count": 8,
-  "roic_available": 3441,
-  "operating_margin_available": 3416,
+  "roic_available": 3320,
+  "operating_margin_available": 3297,
   "fcf_yield_available": 3679
 }
